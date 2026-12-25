@@ -2,125 +2,656 @@
  "season": 1,
  "teams": {
   "arizona-rhinos": {
-   "owner": null,
+   "owner": {
+    "name": "jon",
+    "user": "foreizn",
+    "id": 81144618
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "jon",
+     "user": "foreizn",
+     "id": 81144618
+    },
+    {
+     "name": "swingxoxo",
+     "user": "swingxoxo",
+     "id": 375524674
+    },
+    {
+     "name": "Tendeds",
+     "user": "tendeds",
+     "id": 1386514421
+    },
+    {
+     "name": "ultra slime",
+     "user": "pay1of1",
+     "id": 3665050185
+    }
+   ]
   },
   "atlanta-knights": {
-   "owner": null,
+   "owner": {
+    "name": "des",
+    "user": "deslocks",
+    "id": 338993801
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "des",
+     "user": "deslocks",
+     "id": 338993801
+    },
+    {
+     "name": "jexxo",
+     "user": "warriorbrother",
+     "id": 59188912
+    },
+    {
+     "name": "KNACKDAFUTURE",
+     "user": "KNACKDAFUTURE",
+     "id": 341714147
+    }
+   ]
   },
   "carolina-hawks": {
-   "owner": null,
+   "owner": {
+    "name": "rocko",
+    "user": "rockooo0o",
+    "id": 2294770126
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "babybooneegy",
+     "user": "babybooneegy",
+     "id": 88153945
+    },
+    {
+     "name": "CenZation",
+     "user": "CenZation",
+     "id": 1352795779
+    },
+    {
+     "name": "linc",
+     "user": "Iinc1122",
+     "id": 417782994
+    },
+    {
+     "name": "rocko",
+     "user": "rockooo0o",
+     "id": 2294770126
+    }
+   ]
   },
   "denver-ducks": {
-   "owner": null,
+   "owner": {
+    "name": "Dlo",
+    "user": "playawalkin",
+    "id": 101472318
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "Dlo",
+     "user": "playawalkin",
+     "id": 101472318
+    },
+    {
+     "name": "Jer Jer",
+     "user": "jbad1l85",
+     "id": 1392402101
+    },
+    {
+     "name": "oaepak",
+     "user": "oaepak",
+     "id": 4376228199
+    },
+    {
+     "name": "OneMan0ffense",
+     "user": "OneMan0ffense",
+     "id": 10211560440
+    },
+    {
+     "name": "rico",
+     "user": "DEKUDROPPEDYOU",
+     "id": 99285204
+    },
+    {
+     "name": "Shady",
+     "user": "IayzeEnthusiast595",
+     "id": 672367434
+    }
+   ]
   },
   "detroit-pirates": {
-   "owner": null,
+   "owner": {
+    "name": "r3wc",
+    "user": "r3wc",
+    "id": 397846547
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "Boom",
+     "user": "AutoBIocker",
+     "id": 4438229232
+    },
+    {
+     "name": "nixogen",
+     "user": "nixogen",
+     "id": 430431824
+    },
+    {
+     "name": "r3wc",
+     "user": "r3wc",
+     "id": 397846547
+    }
+   ]
   },
   "honolulu-whales": {
-   "owner": null,
+   "owner": {
+    "name": "moon",
+    "user": "SpotupGoatMVP",
+    "id": 139400126
+   },
    "gm": null,
-   "coach": null,
-   "roster": []
+   "coach": {
+    "name": "IlIlIlIlIlIl",
+    "user": "Top5CatBoy",
+    "id": 5594427885
+   },
+   "roster": [
+    {
+     "name": "IlIlIlIlIlIl",
+     "user": "Top5CatBoy",
+     "id": 5594427885
+    },
+    {
+     "name": "moon",
+     "user": "SpotupGoatMVP",
+     "id": 139400126
+    }
+   ]
   },
   "kentucky-bears": {
-   "owner": null,
+   "owner": {
+    "name": "kaire",
+    "user": "roblox_user_7949705737",
+    "id": 7949705737
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "kaire",
+     "user": "roblox_user_7949705737",
+     "id": 7949705737
+    },
+    {
+     "name": "Twon",
+     "user": "WongTwonSoup",
+     "id": 5581351524
+    }
+   ]
   },
   "miami-dragons": {
-   "owner": null,
+   "owner": {
+    "name": "Expvsed",
+    "user": "lExpvsed",
+    "id": 1158940075
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "Expvsed",
+     "user": "lExpvsed",
+     "id": 1158940075
+    },
+    {
+     "name": "hawkkevin",
+     "user": "hawkkevin",
+     "id": 111837225
+    },
+    {
+     "name": "IKYTO",
+     "user": "rayneoui",
+     "id": 1194196538
+    },
+    {
+     "name": "shade",
+     "user": "ExtremeShade",
+     "id": 98231891
+    },
+    {
+     "name": "Water",
+     "user": "WaterElementaI",
+     "id": 138069601
+    },
+    {
+     "name": "xbannedLSK",
+     "user": "xbannedLSK",
+     "id": 205611013
+    }
+   ]
   },
   "minnesota-vipers": {
-   "owner": null,
+   "owner": {
+    "name": "KFJDJDJDJFHKOOKOOKAK",
+    "user": "Saruyiko",
+    "id": 1892362951
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "KFJDJDJDJFHKOOKOOKAK",
+     "user": "Saruyiko",
+     "id": 1892362951
+    }
+   ]
   },
   "mississippi-mustangs": {
-   "owner": null,
+   "owner": {
+    "name": "auroragorgeous",
+    "user": "auroragorgeous",
+    "id": 79644624
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "auroragorgeous",
+     "user": "auroragorgeous",
+     "id": 79644624
+    },
+    {
+     "name": "breeze",
+     "user": "9reeze",
+     "id": 3088705406
+    },
+    {
+     "name": "Dee",
+     "user": "GeeSelm",
+     "id": 10133749363
+    },
+    {
+     "name": "deej",
+     "user": "deej38401743",
+     "id": 618212364
+    },
+    {
+     "name": "dquj",
+     "user": "dquj",
+     "id": 417305651
+    },
+    {
+     "name": "Keen",
+     "user": "KenleyII",
+     "id": 110573953
+    },
+    {
+     "name": "ordi",
+     "user": "ordikillin",
+     "id": 2837763950
+    },
+    {
+     "name": "vecolt",
+     "user": "vecolt",
+     "id": 1542888997
+    }
+   ]
   },
   "new-jersey-jackrabbits": {
-   "owner": null,
+   "owner": {
+    "name": "zeez",
+    "user": "lblamehypergamy",
+    "id": 12081858245
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "Checkns",
+     "user": "gclx",
+     "id": 417700986
+    },
+    {
+     "name": "magic",
+     "user": "MagicPorterJr",
+     "id": 10759772291
+    },
+    {
+     "name": "rokky",
+     "user": "vrqf_q",
+     "id": 1721173461
+    },
+    {
+     "name": "sel",
+     "user": "sentimentalfeelin",
+     "id": 664188290
+    },
+    {
+     "name": "slim",
+     "user": "trashdefender67",
+     "id": 11378813167
+    },
+    {
+     "name": "zeez",
+     "user": "lblamehypergamy",
+     "id": 12081858245
+    }
+   ]
   },
   "new-york-gorillas": {
-   "owner": null,
-   "gm": null,
+   "owner": {
+    "name": "ymmit",
+    "user": "ymmits",
+    "id": 4620962037
+   },
+   "gm": {
+    "name": "rosewood",
+    "user": "rosewood",
+    "id": 1227806
+   },
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "BARCA2027UCLCHAMPS",
+     "user": "BARCA2027UCLCHAMPS",
+     "id": 1038572165
+    },
+    {
+     "name": "jtc",
+     "user": "throwthebreak",
+     "id": 1005475197
+    },
+    {
+     "name": "miyu6i",
+     "user": "miyu6i",
+     "id": 7396360586
+    },
+    {
+     "name": "rosewood",
+     "user": "rosewood",
+     "id": 1227806
+    },
+    {
+     "name": "ymmit",
+     "user": "ymmits",
+     "id": 4620962037
+    }
+   ]
   },
   "ohio-tigers": {
-   "owner": null,
+   "owner": {
+    "name": "TheDimer",
+    "user": "TheDimer",
+    "id": 21484450
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "TheDimer",
+     "user": "TheDimer",
+     "id": 21484450
+    }
+   ]
   },
   "pennsylvania-cougars": {
-   "owner": null,
+   "owner": {
+    "name": "splash",
+    "user": "InSplashyWeTrust",
+    "id": 2579963218
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "cxyq",
+     "user": "DefenseOfHell",
+     "id": 329183068
+    },
+    {
+     "name": "Johnny_Joestar",
+     "user": "TyDomes",
+     "id": 1502292054
+    },
+    {
+     "name": "maleek",
+     "user": "baoky",
+     "id": 1651811
+    },
+    {
+     "name": "plou899",
+     "user": "plou899",
+     "id": 4736550749
+    },
+    {
+     "name": "splash",
+     "user": "InSplashyWeTrust",
+     "id": 2579963218
+    }
+   ]
   },
   "san-diego-sharks": {
-   "owner": null,
+   "owner": {
+    "name": "zilIaaaa",
+    "user": "bravokid",
+    "id": 55601305
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "drakesaidimovo",
+     "user": "AnhTraiii",
+     "id": 173215136
+    },
+    {
+     "name": "zilIaaaa",
+     "user": "bravokid",
+     "id": 55601305
+    }
+   ]
   },
   "tennessee-trojans": {
-   "owner": null,
+   "owner": {
+    "name": "dku",
+    "user": "dkuato",
+    "id": 5175477628
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "dku",
+     "user": "dkuato",
+     "id": 5175477628
+    }
+   ]
   },
   "texas-wolverines": {
-   "owner": null,
+   "owner": {
+    "name": "Angel",
+    "user": "ScarredLyfe",
+    "id": 1177474779
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "Angel",
+     "user": "ScarredLyfe",
+     "id": 1177474779
+    },
+    {
+     "name": "bliss",
+     "user": "luvinglez",
+     "id": 1105234609
+    },
+    {
+     "name": "delete",
+     "user": "personalfund",
+     "id": 2441380617
+    },
+    {
+     "name": "Kamashi",
+     "user": "EasilyKamashi",
+     "id": 1050546619
+    },
+    {
+     "name": "Keron",
+     "user": "FrmKeron",
+     "id": 31051609
+    },
+    {
+     "name": "OVOANDY",
+     "user": "OVOANDY",
+     "id": 2709758882
+    },
+    {
+     "name": "vvs",
+     "user": "Sentvvs",
+     "id": 4290770673
+    }
+   ]
   },
   "utah-jays": {
-   "owner": null,
+   "owner": {
+    "name": "Hype",
+    "user": "aIIthehype",
+    "id": 516243171
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "BraveShaq",
+     "user": "BraveShaq",
+     "id": 475923848
+    },
+    {
+     "name": "Dyla",
+     "user": "dyla341",
+     "id": 314778172
+    },
+    {
+     "name": "HerpesloveSore",
+     "user": "HerpesloveSore",
+     "id": 104530954
+    },
+    {
+     "name": "Hype",
+     "user": "aIIthehype",
+     "id": 516243171
+    },
+    {
+     "name": "jammin",
+     "user": "jammxin",
+     "id": 60040753
+    },
+    {
+     "name": "Neal",
+     "user": "ParallaxError",
+     "id": 38731979
+    },
+    {
+     "name": "rob",
+     "user": "Robbified",
+     "id": 918794013
+    },
+    {
+     "name": "Vibe",
+     "user": "IAmOneVibe",
+     "id": 246978614
+    }
+   ]
   },
   "washington-bulls": {
-   "owner": null,
+   "owner": {
+    "name": "drx",
+    "user": "devhourr",
+    "id": 173203462
+   },
    "gm": null,
    "coach": null,
-   "roster": []
+   "roster": [
+    {
+     "name": "drx",
+     "user": "devhourr",
+     "id": 173203462
+    }
+   ]
   },
   "wisconsin-wizards": {
-   "owner": null,
-   "gm": null,
-   "coach": null,
-   "roster": []
+   "owner": {
+    "name": "PrimeMinisterOfWeird",
+    "user": "PrimeMinisterOfWeird",
+    "id": 134991623
+   },
+   "gm": {
+    "name": "ExclusiveTrade",
+    "user": "ExclusiveTrade",
+    "id": 103650654
+   },
+   "coach": {
+    "name": "laternotbyeee",
+    "user": "laternotbyeee",
+    "id": 638851690
+   },
+   "roster": [
+    {
+     "name": "deIetement",
+     "user": "deIetement",
+     "id": 445778719
+    },
+    {
+     "name": "diego",
+     "user": "diie_ggoo",
+     "id": 91760377
+    },
+    {
+     "name": "ExclusiveTrade",
+     "user": "ExclusiveTrade",
+     "id": 103650654
+    },
+    {
+     "name": "Jake",
+     "user": "RussMiIlions",
+     "id": 302700564
+    },
+    {
+     "name": "laternotbyeee",
+     "user": "laternotbyeee",
+     "id": 638851690
+    },
+    {
+     "name": "PrimeMinisterOfWeird",
+     "user": "PrimeMinisterOfWeird",
+     "id": 134991623
+    },
+    {
+     "name": "Tsendo",
+     "user": "Tsendo",
+     "id": 823001894
+    },
+    {
+     "name": "Vispon",
+     "user": "Vispon",
+     "id": 88263178
+    }
+   ]
   }
  },
- "updated": "2026-12-25T02:32:22Z"
+ "updated": "2026-12-25T02:46:31Z"
 }
