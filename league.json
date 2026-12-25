@@ -42,6 +42,11 @@
    "coach": null,
    "roster": [
     {
+     "name": "deathgrip",
+     "user": "dawud5123",
+     "id": 43819123
+    },
+    {
      "name": "des",
      "user": "deslocks",
      "id": 338993801
@@ -703,5 +708,5 @@
    ]
   }
  },
- "updated": "2026-12-25T07:57:51Z"
+ "updated": "2026-12-25T08:11:12Z"
 }
