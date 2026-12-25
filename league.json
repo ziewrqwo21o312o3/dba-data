@@ -528,8 +528,16 @@
     "user": "bravokid",
     "id": 55601305
    },
-   "gm": null,
-   "coach": null,
+   "gm": {
+    "name": "astro",
+    "user": "astr0n0micaI",
+    "id": 381122712
+   },
+   "coach": {
+    "name": "drakesaidimovo",
+    "user": "AnhTraiii",
+    "id": 173215136
+   },
    "roster": [
     {
      "name": "astro",
@@ -772,5 +780,5 @@
    ]
   }
  },
- "updated": "2026-12-25T21:04:29Z"
+ "updated": "2026-12-25T21:29:53Z"
 }
