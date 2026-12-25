@@ -11,6 +11,11 @@
    "coach": null,
    "roster": [
     {
+     "name": "ayalol",
+     "user": "evil_crow67",
+     "id": 12016619167
+    },
+    {
      "name": "jon",
      "user": "foreizn",
      "id": 81144618
@@ -795,5 +800,5 @@
    ]
   }
  },
- "updated": "2026-12-25T21:59:12Z"
+ "updated": "2026-12-25T22:06:43Z"
 }
