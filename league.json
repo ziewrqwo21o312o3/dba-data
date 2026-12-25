@@ -571,6 +571,11 @@
    "coach": null,
    "roster": [
     {
+     "name": "dallas",
+     "user": "guardwrithe",
+     "id": 483559602
+    },
+    {
      "name": "dku",
      "user": "dkuato",
      "id": 5175477628
@@ -790,5 +795,5 @@
    ]
   }
  },
- "updated": "2026-12-25T21:52:28Z"
+ "updated": "2026-12-25T21:59:12Z"
 }
