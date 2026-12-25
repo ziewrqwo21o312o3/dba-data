@@ -473,6 +473,11 @@
    "coach": null,
    "roster": [
     {
+     "name": "astro",
+     "user": "astr0n0micaI",
+     "id": 381122712
+    },
+    {
      "name": "drakesaidimovo",
      "user": "AnhTraiii",
      "id": 173215136
@@ -683,5 +688,5 @@
    ]
   }
  },
- "updated": "2026-12-25T06:13:20Z"
+ "updated": "2026-12-25T06:28:25Z"
 }
