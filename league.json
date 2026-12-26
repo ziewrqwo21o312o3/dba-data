@@ -62,6 +62,11 @@
    "coach": null,
    "roster": [
     {
+     "name": "cat",
+     "user": "gus_stirfry55",
+     "id": 1733766491
+    },
+    {
      "name": "deathgrip",
      "user": "dawud5123",
      "id": 43819123
@@ -867,5 +872,5 @@
    ]
   }
  },
- "updated": "2026-12-26T01:37:06Z"
+ "updated": "2026-12-26T01:44:48Z"
 }
