@@ -518,7 +518,11 @@
     "id": 2579963218
    },
    "gm": null,
-   "coach": null,
+   "coach": {
+    "name": "plou899",
+    "user": "plou899",
+    "id": 4736550749
+   },
    "roster": [
     {
      "name": "calldecline",
@@ -825,5 +829,5 @@
    ]
   }
  },
- "updated": "2026-12-26T00:07:18Z"
+ "updated": "2026-12-26T00:13:01Z"
 }
