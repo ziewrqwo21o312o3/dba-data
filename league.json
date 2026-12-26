@@ -202,7 +202,11 @@
     "user": "SpotupGoatMVP",
     "id": 139400126
    },
-   "gm": null,
+   "gm": {
+    "name": "InteriorLockk",
+    "user": "InteriorLockk",
+    "id": 8306320702
+   },
    "coach": {
     "name": "IlIlIlIlIlIl",
     "user": "Top5CatBoy",
@@ -833,5 +837,5 @@
    ]
   }
  },
- "updated": "2026-12-26T00:13:56Z"
+ "updated": "2026-12-26T00:22:42Z"
 }
