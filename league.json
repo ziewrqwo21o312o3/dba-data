@@ -339,7 +339,11 @@
     "id": 1892362951
    },
    "gm": null,
-   "coach": null,
+   "coach": {
+    "name": "denzel",
+    "user": "Scriggan",
+    "id": 1210670575
+   },
    "roster": [
     {
      "name": "8688q",
@@ -905,5 +909,5 @@
    ]
   }
  },
- "updated": "2026-12-26T03:55:18Z"
+ "updated": "2026-12-26T04:29:50Z"
 }
