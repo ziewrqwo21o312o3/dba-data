@@ -685,7 +685,11 @@
     "user": "ScarredLyfe",
     "id": 1177474779
    },
-   "gm": null,
+   "gm": {
+    "name": "delete",
+    "user": "personalfund",
+    "id": 2441380617
+   },
    "coach": null,
    "roster": [
     {
@@ -892,5 +896,5 @@
    ]
   }
  },
- "updated": "2026-12-26T03:47:33Z"
+ "updated": "2026-12-26T03:54:43Z"
 }
