@@ -250,6 +250,11 @@
    "coach": null,
    "roster": [
     {
+     "name": "Died8yearsago",
+     "user": "pausedmotion",
+     "id": 7770652887
+    },
+    {
      "name": "kaire",
      "user": "roblox_user_7949705737",
      "id": 7949705737
@@ -857,5 +862,5 @@
    ]
   }
  },
- "updated": "2026-12-26T01:19:44Z"
+ "updated": "2026-12-26T01:20:44Z"
 }
