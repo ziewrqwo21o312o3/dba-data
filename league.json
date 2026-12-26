@@ -176,7 +176,11 @@
    ]
   },
   "detroit-pirates": {
-   "owner": null,
+   "owner": {
+    "name": "r3wc",
+    "user": "r3wc",
+    "id": 397846547
+   },
    "gm": null,
    "coach": null,
    "roster": [
@@ -878,5 +882,5 @@
    ]
   }
  },
- "updated": "2026-12-26T02:05:38Z"
+ "updated": "2026-12-26T02:16:27Z"
 }
