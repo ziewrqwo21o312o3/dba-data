@@ -517,7 +517,11 @@
     "user": "InSplashyWeTrust",
     "id": 2579963218
    },
-   "gm": null,
+   "gm": {
+    "name": "cxyq",
+    "user": "DefenseOfHell",
+    "id": 329183068
+   },
    "coach": {
     "name": "plou899",
     "user": "plou899",
@@ -829,5 +833,5 @@
    ]
   }
  },
- "updated": "2026-12-26T00:13:01Z"
+ "updated": "2026-12-26T00:13:56Z"
 }
