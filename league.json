@@ -588,7 +588,11 @@
     "user": "TheDimer",
     "id": 21484450
    },
-   "gm": null,
+   "gm": {
+    "name": "rtmmag",
+    "user": "rtmmag",
+    "id": 137312005
+   },
    "coach": null,
    "roster": [
     {
@@ -968,5 +972,5 @@
    ]
   }
  },
- "updated": "2026-12-27T18:29:41Z"
+ "updated": "2026-12-27T18:33:47Z"
 }
