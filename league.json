@@ -505,7 +505,11 @@
    ]
   },
   "new-york-gorillas": {
-   "owner": null,
+   "owner": {
+    "name": "ymmit",
+    "user": "ymmits",
+    "id": 4620962037
+   },
    "gm": {
     "name": "rosewood",
     "user": "rosewood",
@@ -936,5 +940,5 @@
    ]
   }
  },
- "updated": "2026-12-27T04:35:21Z"
+ "updated": "2026-12-27T04:36:11Z"
 }
