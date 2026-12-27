@@ -555,22 +555,13 @@
     "user": "TheDimer",
     "id": 21484450
    },
-   "gm": {
-    "name": "rtmmag",
-    "user": "rtmmag",
-    "id": 137312005
-   },
+   "gm": null,
    "coach": null,
    "roster": [
     {
      "name": "GEN",
      "user": "GENOC9DE",
      "id": 502161962
-    },
-    {
-     "name": "rtmmag",
-     "user": "rtmmag",
-     "id": 137312005
     },
     {
      "name": "star",
@@ -939,5 +930,5 @@
    ]
   }
  },
- "updated": "2026-12-26T22:09:26Z"
+ "updated": "2026-12-27T01:23:08Z"
 }
