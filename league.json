@@ -63,8 +63,16 @@
     "user": "deslocks",
     "id": 338993801
    },
-   "gm": null,
-   "coach": null,
+   "gm": {
+    "name": "KNACKDAFUTURE",
+    "user": "KNACKDAFUTURE",
+    "id": 341714147
+   },
+   "coach": {
+    "name": "jexxo",
+    "user": "warriorbrother",
+    "id": 59188912
+   },
    "roster": [
     {
      "name": "cat",
@@ -940,5 +948,5 @@
    ]
   }
  },
- "updated": "2026-12-27T07:56:15Z"
+ "updated": "2026-12-27T08:55:42Z"
 }
