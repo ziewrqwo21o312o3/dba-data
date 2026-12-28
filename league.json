@@ -613,7 +613,11 @@
     "user": "rtmmag",
     "id": 137312005
    },
-   "coach": null,
+   "coach": {
+    "name": "GEN",
+    "user": "GENOC9DE",
+    "id": 502161962
+   },
    "roster": [
     {
      "name": "GEN",
@@ -1002,5 +1006,5 @@
    ]
   }
  },
- "updated": "2026-12-28T00:59:33Z"
+ "updated": "2026-12-28T02:31:37Z"
 }
