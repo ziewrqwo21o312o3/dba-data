@@ -382,7 +382,7 @@
   },
   "minnesota-vipers": {
    "owner": {
-    "name": "KFJDJDJDJFHKOOKOOKAK",
+    "name": "iso",
     "user": "Saruyiko",
     "id": 1892362951
    },
@@ -419,6 +419,11 @@
      "id": 1210670575
     },
     {
+     "name": "iso",
+     "user": "Saruyiko",
+     "id": 1892362951
+    },
+    {
      "name": "IsoIggy",
      "user": "IsoIggy",
      "id": 11616009922
@@ -427,11 +432,6 @@
      "name": "kerseyy",
      "user": "PourinRains",
      "id": 1910317684
-    },
-    {
-     "name": "KFJDJDJDJFHKOOKOOKAK",
-     "user": "Saruyiko",
-     "id": 1892362951
     },
     {
      "name": "sonion",
@@ -1011,5 +1011,5 @@
    ]
   }
  },
- "updated": "2026-12-28T07:16:54Z"
+ "updated": "2026-12-28T18:43:09Z"
 }
