@@ -765,7 +765,11 @@
     "user": "dkuato",
     "id": 5175477628
    },
-   "gm": null,
+   "gm": {
+    "name": "Essence",
+    "user": "Hollipiom",
+    "id": 1637327488
+   },
    "coach": null,
    "roster": [
     {
@@ -1016,5 +1020,5 @@
    ]
   }
  },
- "updated": "2026-12-28T21:16:55Z"
+ "updated": "2026-12-29T00:02:33Z"
 }
