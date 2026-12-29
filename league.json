@@ -267,7 +267,7 @@
    },
    "coach": {
     "name": "IlIlIlIlIlIl",
-    "user": "Top5CatBoy",
+    "user": "KYDRIX_INSECRETWARS",
     "id": 5594427885
    },
    "roster": [
@@ -278,7 +278,7 @@
     },
     {
      "name": "IlIlIlIlIlIl",
-     "user": "Top5CatBoy",
+     "user": "KYDRIX_INSECRETWARS",
      "id": 5594427885
     },
     {
@@ -429,11 +429,6 @@
      "id": 11616009922
     },
     {
-     "name": "kerseyy",
-     "user": "PourinRains",
-     "id": 1910317684
-    },
-    {
      "name": "sonion",
      "user": "bahnab",
      "id": 90459281
@@ -521,11 +516,6 @@
      "id": 10759772291
     },
     {
-     "name": "rokky",
-     "user": "vrqf_q",
-     "id": 1721173461
-    },
-    {
      "name": "sel",
      "user": "sentimentalfeelin",
      "id": 664188290
@@ -539,6 +529,11 @@
      "name": "supersoap221",
      "user": "supersoap221",
      "id": 791530926
+    },
+    {
+     "name": "vrqf_q",
+     "user": "vrqf_q",
+     "id": 1721173461
     },
     {
      "name": "zeez",
@@ -1020,5 +1015,7 @@
    ]
   }
  },
- "updated": "2026-12-29T00:02:33Z"
+ "schedule": [],
+ "stats": [],
+ "updated": "2026-12-29T00:15:02Z"
 }
